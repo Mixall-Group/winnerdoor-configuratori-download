@@ -1,19 +1,19 @@
-# Configuratore Privati Winnerdoor e WinnerLite 1.0.17
+# Configuratore Privati Winnerdoor e WinnerLite 1.0.18
 
 Il Configuratore Privati comprende Winnerdoor e WinnerLite nello stesso programma Windows e nella stessa applicazione online. All'avvio si sceglie il prodotto, poi una preconfigurazione di catalogo oppure una nuova configurazione. Il riferimento cliente è obbligatorio prima dell'esportazione PDF.
 
-## Novità della 1.0.17
+## Novità della 1.0.18
 
-- Il configuratore cerca aggiornamenti anche durante una sessione aperta. Al rilevamento di un aggiornamento obbligatorio salva il lavoro in una bozza di recupero.
-- Dalla 1.0.17, Windows verifica anche la firma Ed25519 dei manifesti dei prossimi aggiornamenti. Il passaggio dalla 1.0.16 mantiene i controlli HTTPS e SHA-256 già presenti.
+- Per Alluminio Legno il codice modello usa il prefisso W. La variante interna distingue il sistema, per esempio L1 - Liscio.
+- Il tipo di cilindro si sceglie da un menu a tendina in Winnerdoor e WinnerLite.
 
 ## Download e accesso online
 
 - [Centro download Winnerdoor](https://www.winnerdoor.it/test-page)
 - [Configuratore online](https://configurators.web-bay.com/)
-- [Release 1.0.17](https://github.com/Mixall-Group/winnerdoor-configuratori-download/releases/tag/winnerdoor-privati-v1.0.17)
-- [Installer Windows x64](https://github.com/Mixall-Group/winnerdoor-configuratori-download/releases/download/winnerdoor-privati-v1.0.17/Winnerdoor-Setup-1.0.17.exe)
-- [ZIP portabile](https://github.com/Mixall-Group/winnerdoor-configuratori-download/releases/download/winnerdoor-privati-v1.0.17/Winnerdoor-Privati-1.0.17-portabile.zip)
+- [Release 1.0.18](https://github.com/Mixall-Group/winnerdoor-configuratori-download/releases/tag/winnerdoor-privati-v1.0.18)
+- [Installer Windows x64](https://github.com/Mixall-Group/winnerdoor-configuratori-download/releases/download/winnerdoor-privati-v1.0.18/Winnerdoor-Setup-1.0.18.exe)
+- [ZIP portabile](https://github.com/Mixall-Group/winnerdoor-configuratori-download/releases/download/winnerdoor-privati-v1.0.18/Winnerdoor-Privati-1.0.18-portabile.zip)
 
 La consegna comprende installer, ZIP, GUIDA_PRIVATI.txt e SHA256SUMS.txt. Sorgenti e materiali aziendali restano privati. Installer e ZIP sono stati verificati rispetto alla distinta locale, compresi dimensioni, impronte SHA-256 e contenuti dell'archivio.
 
@@ -29,4 +29,4 @@ Le immagini continuano a usare Imgur e le origini attuali. Il nuovo archivio vie
 
 ## Controlli del rilascio
 
-Sono passati 367 test Rust e 31 test web. Il passaggio locale dalla 1.0.16 ha riaperto l’app e conservato le bozze Winnerdoor e WinnerLite. È stato verificato il rifiuto di un manifesto alterato.
+Sono passati 369 test Rust e 31 test web. I quattro allegati scaricati da GitHub coincidono con la distinta di rilascio. La firma Ed25519 del manifesto 1.0.18 è stata verificata sui byte pubblicati.
