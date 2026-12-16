@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "product": "winnerdoor-privati",
+  "channel": "stable",
+  "minimum_app_version": "1.0.20",
+  "sequence": 19,
+  "release": "1.0.22",
+  "publication": "published",
+  "packages": [
+    {
+      "kind": "application",
+      "url": "https://github.com/Mixall-Group/winnerdoor-configuratori-download/releases/download/winnerdoor-privati-v1.0.22/Winnerdoor-Setup-1.0.22.exe",
+      "sha256": "636ffb8e0b3ba08fc0f37dd9c4f2edf0a19abe755ff0fb73265640a65c892d00",
+      "size": 19888702
+    },
+    {
+      "kind": "application",
+      "url": "https://github.com/Mixall-Group/winnerdoor-configuratori-download/releases/download/winnerdoor-privati-v1.0.22/Winnerdoor-Privati-1.0.22-portabile.zip",
+      "sha256": "b195ac608c92a4f08e026ec49aacd42d8d487ddae487d43bda02db97087c4f91",
+      "size": 25003848
+    }
+  ]
+}
